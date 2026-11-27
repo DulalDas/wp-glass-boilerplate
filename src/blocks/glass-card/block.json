@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "my-glass-plugin/glass-card",
+  "title": "Glass Card",
+  "category": "design",
+  "icon": "format-image",
+  "description": "A frosted-glass card with a title, text and an optional button.",
+  "attributes": {
+    "title": { "type": "string", "source": "html", "selector": "h3", "default": "Glass card" },
+    "text": { "type": "string", "source": "html", "selector": "p", "default": "Edit me in the block editor." },
+    "buttonText": { "type": "string", "default": "Learn more" },
+    "buttonUrl": { "type": "string", "default": "" },
+    "accent": { "type": "string", "default": "aurora" }
+  },
+  "supports": { "align": ["wide", "full"], "html": false },
+  "editorScript": "my-glass-plugin-editor",
+  "editorStyle": "my-glass-plugin-editor",
+  "style": "my-glass-plugin-view",
+  "viewScript": "my-glass-plugin-view"
+}

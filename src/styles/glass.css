@@ -1,0 +1,25 @@
+/* Glass design tokens. Everything is scoped under .mgp so it never leaks into the theme or wp-admin. */
+.mgp{--g-blur:22px;--g-bg:rgba(255,255,255,.58);--g-bd:rgba(255,255,255,.7);--g-fg:#14161c;--g-mut:#5b6170;--g-ac:#0a84ff;--g-ac2:#bf5af2;--g-r:22px;
+ --g-sh:0 10px 36px rgba(31,38,80,.18),inset 0 1px 0 rgba(255,255,255,.75);
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--g-fg)}
+@media (prefers-color-scheme:dark){.mgp.mgp-auto{--g-bg:rgba(30,32,44,.58);--g-bd:rgba(255,255,255,.15);--g-fg:#f2f4f8;--g-mut:#a3a9b8}}
+.mgp-stage{padding:22px;border-radius:30px;background:radial-gradient(circle at 10% 10%,#bfdbfe,transparent 45%),radial-gradient(circle at 90% 20%,#fbcfe8,transparent 42%),radial-gradient(circle at 70% 95%,#c4b5fd,transparent 45%),#eef2ff}
+.mgp-stage[data-accent=sunset]{background:radial-gradient(circle at 10% 10%,#fed7aa,transparent 45%),radial-gradient(circle at 90% 20%,#fecdd3,transparent 42%),radial-gradient(circle at 70% 95%,#fde68a,transparent 45%),#fff7ed}
+.mgp-stage[data-accent=ocean]{background:radial-gradient(circle at 10% 10%,#a5f3fc,transparent 45%),radial-gradient(circle at 90% 20%,#bfdbfe,transparent 42%),radial-gradient(circle at 70% 95%,#99f6e4,transparent 45%),#ecfeff}
+.mgp-card{background:var(--g-bg);-webkit-backdrop-filter:saturate(180%) blur(var(--g-blur));backdrop-filter:saturate(180%) blur(var(--g-blur));border:1px solid var(--g-bd);border-radius:var(--g-r);box-shadow:var(--g-sh);padding:20px;transition:transform .25s ease}
+.mgp-card h3{margin:0 0 6px;font-size:20px}.mgp-card p{margin:0 0 12px;color:var(--g-mut)}
+.mgp-eyebrow{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--g-mut);margin-bottom:4px}
+.mgp-btn{appearance:none;display:inline-block;border:1px solid var(--g-bd);background:var(--g-bg);color:var(--g-fg);border-radius:999px;padding:10px 18px;font:600 14px/1 inherit;cursor:pointer;text-decoration:none;transition:transform .12s ease,filter .2s}
+.mgp-btn:hover{filter:brightness(1.05)}.mgp-btn:active{transform:scale(.96)}
+.mgp-btn.is-primary{background:linear-gradient(135deg,var(--g-ac),var(--g-ac2));color:#fff;border-color:transparent}
+.mgp-btn:disabled{opacity:.5;cursor:default}
+.mgp-btn:focus-visible,.mgp-input:focus-visible,.mgp-switch:focus-visible{outline:2px solid var(--g-ac);outline-offset:2px}
+.mgp-field{display:block;margin:0 0 14px}.mgp-field>span{display:block;font-size:12px;font-weight:600;color:var(--g-mut);margin-bottom:5px}
+.mgp-input{box-sizing:border-box;width:100%;padding:10px 14px;border-radius:14px;border:1px solid var(--g-bd);background:rgba(255,255,255,.55);color:inherit;font:inherit}
+.mgp-switch{appearance:none;position:relative;width:51px;height:31px;border-radius:999px;border:0;background:rgba(120,120,128,.32);cursor:pointer;transition:background .25s;flex:none}
+.mgp-switch::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.mgp-switch[aria-checked=true]{background:#34c759}.mgp-switch[aria-checked=true]::after{transform:translateX(20px)}
+.mgp-switchrow{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:14px}
+.mgp-toast{position:fixed;right:24px;bottom:24px;padding:12px 18px;border-radius:16px;background:var(--g-bg);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--g-bd);box-shadow:var(--g-sh);font-weight:600;z-index:100000}
+.mgp-credit{font-size:12px;color:var(--g-mut);margin-top:14px}.mgp-credit a{color:inherit}
+@media (prefers-reduced-motion:reduce){.mgp *{transition:none!important}}

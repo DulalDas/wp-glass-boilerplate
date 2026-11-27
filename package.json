@@ -1,0 +1,20 @@
+{
+  "name": "my-glass-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern WordPress plugin boilerplate: Vite + React (wp.element) blocks, glass UI components, one-command zip.",
+  "license": "GPL-2.0-or-later",
+  "author": "Dulal Das (https://www.facebook.com/share/1CJkZsQtna/)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "zip": "node scripts/zip.mjs",
+    "package": "node scripts/build.mjs && node scripts/zip.mjs",
+    "init": "node scripts/init.mjs"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1",
+    "vite": "^6.4.6"
+  }
+}

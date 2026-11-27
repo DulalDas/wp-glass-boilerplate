@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "my-glass-plugin/glass-hello",
+  "title": "Glass Hello (dynamic)",
+  "category": "design",
+  "icon": "smiley",
+  "description": "Example of a server-rendered block that reads the plugin settings.",
+  "attributes": { "name": { "type": "string", "default": "" } },
+  "supports": { "html": false },
+  "editorScript": "my-glass-plugin-editor",
+  "editorStyle": "my-glass-plugin-editor",
+  "style": "my-glass-plugin-view"
+}
